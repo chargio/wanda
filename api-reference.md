@@ -1,4 +1,4 @@
-# Wanda v2.2.0 - API Reference
+# Wanda v2.2.1 - API Reference
 
 ## Modules
 
@@ -67,6 +67,10 @@ installed.
 
 - [Wanda.Support.Enum](Wanda.Support.Enum.md): Enum  module with added macros to define a type,
 check supported values and validate possible values
+
+- [Wanda.Support.HttpClient](Wanda.Support.HttpClient.md): HTTP client behaviour wrapping `HTTPoison`. The default implementation forwards
+to HTTPoison; callers resolve the implementation from the `:http_client`
+application env, and tests substitute a Mox mock.
 
 - [Wanda.Users.User](Wanda.Users.User.md): Represents the user performing actions in the system.
 
